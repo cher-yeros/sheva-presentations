@@ -8,7 +8,7 @@ import { rise } from "../motion";
 
 export function SubscriptionSlide() {
   return (
-    <SlideFrame slideNumber={12} title={subscriptionPricing.title}>
+    <SlideFrame slideNumber={11} title={subscriptionPricing.title}>
       <motion.div
         className="flex h-full flex-col"
         initial="hidden"

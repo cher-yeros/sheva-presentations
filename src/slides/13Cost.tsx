@@ -22,7 +22,7 @@ const chartData = costGlance.categories.map((category, i) => ({
 
 export function CostSlide() {
   return (
-    <SlideFrame slideNumber={14} title={costGlance.title}>
+    <SlideFrame slideNumber={13} title={costGlance.title}>
       <motion.div
         className="flex h-full flex-col"
         initial="hidden"

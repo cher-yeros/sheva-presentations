@@ -8,7 +8,6 @@ export type SlideId =
   | "benefits"
   | "modalities"
   | "packages"
-  | "includes"
   | "oneTime"
   | "subscription"
   | "payment"
@@ -78,22 +77,18 @@ export const aboutSheva = {
   lead: "Full-service digital marketing and creative solutions — strategy, production, advertising, and technology under one roof.",
   stats: [
     { value: "6", label: "Service pillars" },
-    { value: "5", label: "Connected disciplines" },
+    { value: "4", label: "Connected disciplines" },
     { value: "1", label: "Partner for growth" },
   ],
   /** Interconnected service areas */
   pillars: [
     {
-      title: "Marketing Strategy",
-      body: "Objectives, audiences, and digital opportunities.",
+      title: "Marketing and Advertising",
+      body: "Strategy, campaigns, reach, and measurable performance.",
     },
     {
       title: "Creative & production",
       body: "Visual, audio, and digital content — concept to delivery.",
-    },
-    {
-      title: "Marketing & advertising",
-      body: "Campaigns, reach, and measurable performance.",
     },
     {
       title: "Event organizing",
@@ -159,17 +154,21 @@ export const partners = {
   title: "Our partners",
   lead: "Brands and organizations that grow with Sheva.",
   items: [
-    { name: "Royal Foam", logoSrc: "/brand/partners/royal-foam.png" },
-    { name: "Royal Furniture", logoSrc: "/brand/partners/royal-furniture.png" },
-    { name: "Eyomer Hotel", logoSrc: "/brand/partners/eyomer-hotel.png" },
     {
       name: "Kingdom Real Estate",
       logoSrc: "/brand/partners/kingdom-real-estate.png",
     },
-    { name: "Meraki", logoSrc: "/brand/partners/meraki.png" },
-    { name: "Emyona Signage", logoSrc: "/brand/partners/emyona-signage.png" },
-    { name: "Yoyo Socks", logoSrc: "/brand/partners/yoyo-socks.png" },
     { name: "Ghion Homes", logoSrc: "/brand/partners/ghion-homes.png" },
+    { name: "GEM Properties", logoSrc: "/brand/partners/gem-properties.webp" },
+    {
+      name: "Africa Holding Group",
+      logoSrc: "/brand/partners/africa-holding-group.png",
+    },
+    { name: "Royal Foam", logoSrc: "/brand/partners/royal-foam.png" },
+    { name: "Royal Furniture", logoSrc: "/brand/partners/royal-furniture.png" },
+    { name: "Eyomer Hotel", logoSrc: "/brand/partners/eyomer-hotel.png" },
+    { name: "Meraki", logoSrc: "/brand/partners/meraki.png" },
+    { name: "Yoyo Socks", logoSrc: "/brand/partners/yoyo-socks.png" },
     { name: "BGI Ethiopia", logoSrc: "/brand/partners/bgi-ethiopia.webp" },
     {
       name: "General Wingate",
@@ -179,10 +178,6 @@ export const partners = {
       name: "Spark AH Trading",
       logoSrc: "/brand/partners/spark-ah-trading.png",
     },
-    {
-      name: "Africa Holding Group",
-      logoSrc: "/brand/partners/africa-holding-group.png",
-    },
   ],
 } as const;
 
@@ -190,7 +185,9 @@ export const partners = {
 export const platform = {
   eyebrow: "RESOP",
   title: "Real Estate Sales Operation Platform",
-  lead: "One platform for leads, stock, and commissions — built for the whole sales team.",
+  definition:
+    "A sales operations platform that unifies lead management, unit inventory, bookings, and commissions for real estate teams.",
+  lead: "One system for the whole sales team — from first contact to payout.",
   principles: [
     {
       title: "One lead, one owner",
@@ -203,6 +200,38 @@ export const platform = {
     {
       title: "Price and pay need approval",
       body: "Every change logged — who asked, who approved, and why.",
+    },
+  ],
+} as const;
+
+/** What the platform covers — value-led selling points */
+export const coverage = {
+  title: "What the platform covers",
+  lead: "Every module is built to protect revenue, speed the sale, and give your team clearer decisions.",
+  items: [
+    {
+      title: "Leads and follow-up",
+      body: "Every prospect has one owner, with reminders and scoring — so fewer leads slip away and buyers get followed up on time.",
+    },
+    {
+      title: "Units and booking",
+      body: "Live inventory with instant holds and bookings — your team sells with confidence and never double-sells a unit.",
+    },
+    {
+      title: "Price control",
+      body: "Price changes only move with approval and a full trail — margins stay protected and exceptions stay accountable.",
+    },
+    {
+      title: "Commissions and claims",
+      body: "Clear schemes, statements, and claims — agents trust the payout, and finance sees exactly what was earned.",
+    },
+    {
+      title: "Data-driven campaigns",
+      body: "Lead and follow-up insight shows buyer needs and intent — so marketing and sales target the right offers, not guesswork.",
+    },
+    {
+      title: "Live management views",
+      body: "Dashboards from agent to leadership — spot bottlenecks early, coach performance, and act on real-time numbers.",
     },
   ],
 } as const;
@@ -295,8 +324,12 @@ export const packagesMatrix = {
       values: ["—", "✓", "✓"],
     },
     {
-      feature: "Management dashboards & builder",
-      values: ["—", "Dashboards", "Dashboards + builder"],
+      feature: "Management dashboards",
+      values: ["✓", "✓", "✓"],
+    },
+    {
+      feature: "Report builder",
+      values: ["—", "—", "✓"],
     },
     {
       feature: "Documents & e-signature",
@@ -317,51 +350,11 @@ export const packagesMatrix = {
   ],
 } as const;
 
-/** RESOP — package includes (orig slide 7) */
-export const packageIncludes = {
-  title: "What each package includes",
-  packages: [
-    {
-      name: "Essential",
-      subtitle: "Selling with control",
-      items: [
-        "Lead entry, source tracking",
-        "Assignment, duplicate control",
-        "Follow-ups and Today screen",
-        "Pipeline and site visits",
-        "Unit holds and booking",
-        "Dashboards, standard reports",
-      ],
-    },
-    {
-      name: "Professional",
-      subtitle: "Everything in Essential, plus",
-      items: [
-        "Commissions and claims",
-        "Price approval, quotations",
-        "Material library",
-        "WhatsApp and Telegram alerts",
-        "Management dashboards",
-      ],
-    },
-    {
-      name: "Enterprise",
-      subtitle: "Everything in Professional, plus",
-      items: [
-        "Documents, e-signature",
-        "Client portal",
-        "Payment tracking",
-        "Partner and broker access",
-        "Targets and report builder",
-      ],
-    },
-  ],
-  strip: "All packages: real-time data · full ownership · web, Android, iOS",
-} as const;
-
-/** RESOP — one-time pricing (orig slide 8) */
+/** Merged package includes + one-time pricing */
 export const oneTimePricing = {
-  title: "One-time payment: full handover",
+  eyebrow: "One-time modality",
+  title: "Packages & one-time pricing",
+  lead: "What each package includes — with full handover pricing.",
   packages: [
     {
       name: "Essential",
@@ -370,41 +363,41 @@ export const oneTimePricing = {
       priceLabel: "one-time license",
       featured: false,
       items: [
-        "Leads, pipeline, follow-up",
+        "Lead entry, source tracking",
+        "Follow-ups and pipeline",
         "Unit holds and booking",
-        "Supervisor dashboards",
-        "Standard reports",
-      ],
-    },
-    {
-      name: "Professional",
-      subtitle: "Money and governance",
-      price: 798000,
-      priceLabel: "one-time license",
-      featured: true,
-      items: [
-        "Everything in Essential",
-        "Commissions and claims",
-        "Price approval, quotations",
-        "WhatsApp and Telegram",
         "Management dashboards",
       ],
     },
     {
+      name: "Professional",
+      subtitle: "Everything in Essential, plus",
+      price: 798000,
+      priceLabel: "one-time license",
+      featured: true,
+      items: [
+        "Commissions and claims",
+        "Price approval & quotations",
+        "Materials, WhatsApp, Telegram",
+        "Standard & management reports",
+      ],
+    },
+    {
       name: "Enterprise",
-      subtitle: "Companywide",
+      subtitle: "Everything in Professional, plus",
       price: 1365000,
       priceLabel: "one-time license",
       featured: false,
       items: [
-        "Everything in Professional",
-        "Client portal, e-signature",
-        "Payments, partner access",
-        "Targets and report builder",
+        "Documents & e-signature",
+        "Client portal",
+        "Payments & partner access",
+        "Targets & report builder",
       ],
     },
   ],
-  strip: "Includes source code, deployment, training, and 12 months warranty.",
+  strip:
+    "Source code, deployment, training, and 12 months warranty · real-time data · web, Android, iOS",
   footnote: "ETB, incl. taxes. Indicative until discovery.",
 } as const;
 
@@ -624,44 +617,38 @@ export const slides: SlideMeta[] = [
     notes: "",
   },
   {
-    id: "includes",
-    number: 10,
-    title: "What each package includes",
-    notes: "",
-  },
-  {
     id: "oneTime",
-    number: 11,
-    title: "One-time payment: full handover",
+    number: 10,
+    title: "Packages & one-time pricing",
     notes: "",
   },
   {
     id: "subscription",
-    number: 12,
+    number: 11,
     title: "Subscription: managed by Sheva",
     notes: "",
   },
   {
     id: "payment",
-    number: 13,
+    number: 12,
     title: "Flexible payment, full data ownership",
     notes: "",
   },
   {
     id: "cost",
-    number: 14,
+    number: 13,
     title: "Three-year cost at a glance",
     notes: "",
   },
   {
     id: "addons",
-    number: 15,
+    number: 14,
     title: "Other Projects",
     notes: "",
   },
   {
     id: "nextSteps",
-    number: 16,
+    number: 15,
     title: "Next steps",
     dark: true,
     notes: "",

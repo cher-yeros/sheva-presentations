@@ -1,6 +1,5 @@
 import { motion } from "framer-motion";
 import {
-  FaBullhorn,
   FaCalendarCheck,
   FaLaptopCode,
   FaLightbulb,
@@ -16,7 +15,6 @@ import { rise } from "../motion";
 const pillarIcons = [
   FaLightbulb,
   FaPaintBrush,
-  FaBullhorn,
   FaCalendarCheck,
   FaLaptopCode,
 ] as const;
@@ -51,20 +49,20 @@ export function AboutShevaSlide() {
 
         <motion.div
           variants={rise}
-          className="mt-8 grid flex-1 grid-cols-5 content-start gap-5"
+          className="mt-8 grid flex-1 grid-cols-4 content-start gap-6"
         >
           {aboutSheva.pillars.map((pillar, i) => {
             const Icon = pillarIcons[i]!;
             return (
               <div
                 key={pillar.title}
-                className="flex flex-col gap-4 rounded-card border border-border bg-panel p-6"
+                className="flex flex-col gap-4 rounded-card border border-border bg-panel p-7"
               >
                 <IconCircle icon={Icon} size="sm" />
-                <h3 className="text-[28px] font-bold leading-tight text-navy">
+                <h3 className="text-card-title font-bold leading-tight text-navy">
                   {pillar.title}
                 </h3>
-                <p className="text-[24px] leading-snug text-slate">
+                <p className="text-body leading-snug text-slate">
                   {pillar.body}
                 </p>
               </div>

@@ -1,12 +1,12 @@
-import { motion } from 'framer-motion'
-import { SlideFrame } from '../components/SlideFrame'
-import { SlideHeader } from '../components/ui/SlideHeader'
-import { addons } from '../data/proposal'
-import { rise } from '../motion'
+import { motion } from "framer-motion";
+import { SlideFrame } from "../components/SlideFrame";
+import { SlideHeader } from "../components/ui/SlideHeader";
+import { addons } from "../data/proposal";
+import { rise } from "../motion";
 
 export function AddonsSlide() {
   return (
-    <SlideFrame slideNumber={15} title={addons.title}>
+    <SlideFrame slideNumber={14} title={addons.title}>
       <motion.div
         className="flex h-full flex-col"
         initial="hidden"
@@ -36,13 +36,13 @@ export function AddonsSlide() {
                 <motion.tr
                   key={row[0]}
                   variants={rise}
-                  className={i % 2 === 0 ? 'bg-white' : 'bg-panel'}
+                  className={i % 2 === 0 ? "bg-white" : "bg-panel"}
                 >
                   {row.map((cell, ci) => (
                     <td
                       key={`${row[0]}-${ci}`}
                       className={`px-8 py-5 text-body ${
-                        ci === 0 ? 'font-semibold text-navy' : 'text-slate'
+                        ci === 0 ? "font-semibold text-navy" : "text-slate"
                       }`}
                     >
                       {cell}
@@ -54,10 +54,13 @@ export function AddonsSlide() {
           </table>
         </motion.div>
 
-        <motion.p variants={rise} className="mt-auto pt-6 text-caption text-slate">
+        <motion.p
+          variants={rise}
+          className="mt-auto pt-6 text-caption text-slate"
+        >
           {addons.footnote}
         </motion.p>
       </motion.div>
     </SlideFrame>
-  )
+  );
 }
