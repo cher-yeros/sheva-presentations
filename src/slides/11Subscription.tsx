@@ -47,7 +47,7 @@ export function SubscriptionSlide() {
               >
                 {pkg.subtitle}
               </h3>
-              <p className="mt-6 text-[40px] font-bold tabular-nums tracking-tight text-gold">
+              <p className="mt-6 text-[44px] font-bold tabular-nums tracking-tight text-gold">
                 {formatEtb(pkg.price)}
               </p>
               <p

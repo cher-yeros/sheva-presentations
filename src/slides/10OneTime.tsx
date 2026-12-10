@@ -45,13 +45,13 @@ export function OneTimeSlide() {
                 {pkg.name}
               </p>
               <h3
-                className={`mt-2 text-[28px] font-bold leading-tight ${
+                className={`mt-2 text-card-title font-bold leading-tight ${
                   pkg.featured ? "text-white" : "text-navy"
                 }`}
               >
                 {pkg.subtitle}
               </h3>
-              <p className="mt-5 text-[40px] font-bold tabular-nums tracking-tight text-gold">
+              <p className="mt-5 text-[44px] font-bold tabular-nums tracking-tight text-gold">
                 {formatEtb(pkg.price)}
               </p>
               <p
@@ -65,7 +65,7 @@ export function OneTimeSlide() {
                 {pkg.items.map((item) => (
                   <li
                     key={item}
-                    className="flex items-start gap-3 text-[24px] leading-snug"
+                    className="flex items-start gap-3 text-body leading-snug"
                   >
                     <span
                       className="mt-2 h-2 w-2 shrink-0 rounded-full bg-gold"

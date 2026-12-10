@@ -26,10 +26,10 @@
 
   --font: "Space Grotesk", system-ui, sans-serif;
 
-  --fs-eyebrow: 22px;
-  --fs-body: 30px;
-  --fs-card-title: 38px;
-  --fs-slide-title: 64px;
+  --fs-eyebrow: 24px;
+  --fs-body: 36px;
+  --fs-card-title: 40px;
+  --fs-slide-title: 68px;
   --fs-hero: 88px;
 
   --transition-slide: 350ms;

@@ -207,31 +207,31 @@ export const platform = {
 /** What the platform covers — value-led selling points */
 export const coverage = {
   title: "What the platform covers",
-  lead: "Every module is built to protect revenue, speed the sale, and give your team clearer decisions.",
+  lead: "Built to protect revenue, speed the sale, and make decisions clearer.",
   items: [
     {
       title: "Leads and follow-up",
-      body: "Every prospect has one owner, with reminders and scoring — so fewer leads slip away and buyers get followed up on time.",
+      body: "One owner per lead, with scoring and reminders — fewer lost prospects.",
     },
     {
       title: "Units and booking",
-      body: "Live inventory with instant holds and bookings — your team sells with confidence and never double-sells a unit.",
+      body: "Live stock with instant holds — sell confidently, never double-sell.",
     },
     {
       title: "Price control",
-      body: "Price changes only move with approval and a full trail — margins stay protected and exceptions stay accountable.",
+      body: "Approved changes only, with a full trail — margins stay protected.",
     },
     {
       title: "Commissions and claims",
-      body: "Clear schemes, statements, and claims — agents trust the payout, and finance sees exactly what was earned.",
+      body: "Clear schemes and statements — agents trust the payout.",
     },
     {
       title: "Data-driven campaigns",
-      body: "Lead and follow-up insight shows buyer needs and intent — so marketing and sales target the right offers, not guesswork.",
+      body: "Lead insight reveals buyer needs — target the right offers, not guesswork.",
     },
     {
       title: "Live management views",
-      body: "Dashboards from agent to leadership — spot bottlenecks early, coach performance, and act on real-time numbers.",
+      body: "Dashboards from agent to leadership — act on real-time numbers.",
     },
   ],
 } as const;
