@@ -72,7 +72,7 @@ export function TitleSlide() {
 
           <motion.p
             variants={rise}
-            className="mt-7 max-w-[980px] text-body font-medium leading-snug text-white/72"
+            className="mt-7 max-w-[980px] text-[32px] font-medium leading-snug text-white/72"
           >
             Leads, stock, and commissions — one platform for teams of 50 to
             1,000+ agents.

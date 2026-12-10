@@ -38,12 +38,12 @@ export default {
         eyebrow: "0.2em",
       },
       fontSize: {
-        eyebrow: ["24px", { lineHeight: "1.2", letterSpacing: "0.2em" }],
-        body: ["36px", { lineHeight: "1.3" }],
-        "card-title": ["40px", { lineHeight: "1.2" }],
-        "slide-title": ["68px", { lineHeight: "1.1" }],
+        eyebrow: ["22px", { lineHeight: "1.2", letterSpacing: "0.2em" }],
+        body: ["30px", { lineHeight: "1.35" }],
+        "card-title": ["38px", { lineHeight: "1.2" }],
+        "slide-title": ["64px", { lineHeight: "1.12" }],
         hero: ["88px", { lineHeight: "1.05" }],
-        caption: ["28px", { lineHeight: "1.3" }],
+        caption: ["24px", { lineHeight: "1.35" }],
       },
       backgroundImage: {
         "sheva-mesh":

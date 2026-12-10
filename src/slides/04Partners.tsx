@@ -37,7 +37,7 @@ export function PartnersSlide() {
                   className="max-h-[110px] max-w-[210px] object-contain"
                 />
               </div>
-              <p className="text-center text-[28px] font-semibold leading-snug text-navy">
+              <p className="text-center text-[24px] font-semibold leading-snug text-navy">
                 {partner.name}
               </p>
             </div>

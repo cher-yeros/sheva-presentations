@@ -47,10 +47,12 @@ export function CoverageSlide() {
                 className="flex flex-col gap-4 rounded-card border border-border bg-panel p-7"
               >
                 <IconCircle icon={Icon} size="sm" />
-                <h3 className="text-card-title font-bold leading-tight text-navy">
+                <h3 className="text-[32px] font-bold leading-tight text-navy">
                   {item.title}
                 </h3>
-                <p className="text-body leading-snug text-slate">{item.body}</p>
+                <p className="text-[24px] leading-snug text-slate">
+                  {item.body}
+                </p>
               </div>
             );
           })}
