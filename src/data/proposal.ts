@@ -1,29 +1,27 @@
 export type SlideId =
-  | 'title'
-  | 'about'
-  | 'digitalMarketing'
-  | 'production'
-  | 'contentCreation'
-  | 'platform'
-  | 'coverage'
-  | 'benefits'
-  | 'modalities'
-  | 'packages'
-  | 'includes'
-  | 'oneTime'
-  | 'subscription'
-  | 'payment'
-  | 'cost'
-  | 'rollout'
-  | 'addons'
-  | 'nextSteps'
+  | "title"
+  | "about"
+  | "services"
+  | "partners"
+  | "platform"
+  | "coverage"
+  | "benefits"
+  | "modalities"
+  | "packages"
+  | "includes"
+  | "oneTime"
+  | "subscription"
+  | "payment"
+  | "cost"
+  | "addons"
+  | "nextSteps";
 
 export interface SlideMeta {
-  id: SlideId
-  number: number
-  title: string
-  notes?: string
-  dark?: boolean
+  id: SlideId;
+  number: number;
+  title: string;
+  notes?: string;
+  dark?: boolean;
 }
 
 /**
@@ -31,582 +29,539 @@ export interface SlideMeta {
  * Sheva Digitals Company Profile (AfroCash Branded).
  */
 export const company = {
-  name: 'SHEVA TECHNOLOGIES',
-  brand: 'Sheva Digitals',
-  email: 'info@shevadigitals.com',
-  phone: '+251 98 551 9439',
-  phoneTel: '+251985519439',
-  website: 'shevadigitals.com',
-  websiteUrl: 'https://shevadigitals.com',
-  tagline: 'From Idea to Impact.',
-  location: 'Addis Ababa, Ethiopia',
+  name: "SHEVA TECHNOLOGIES",
+  brand: "Sheva Digitals",
+  email: "info@shevadigitals.com",
+  phone: "+251 98 551 9439",
+  phoneTel: "+251985519439",
+  website: "shevadigitals.com",
+  websiteUrl: "https://shevadigitals.com",
+  tagline: "From Idea to Impact.",
+  location: "Addis Ababa, Ethiopia",
   offeringLine:
-    'Digital Marketing, Advertising, Media Production & Technology Solutions',
+    "Digital Marketing, Advertising, Media Production & Technology Solutions",
   mission:
-    'Effective digital growth requires the right combination of creativity, strategy, technology, and execution.',
+    "Effective digital growth requires the right combination of creativity, strategy, technology, and execution.",
   summary:
-    'Sheva Digitals is a full-service digital marketing and creative solutions agency delivering end-to-end growth, advertising, media, and technology solutions for brands, businesses, and institutions.',
+    "Sheva Digitals is a full-service digital marketing and creative solutions agency delivering end-to-end growth, advertising, media, and technology solutions for brands, businesses, and institutions.",
   summaryExtra:
-    'We combine strategic marketing, creative production, advertising, and software development to help organizations strengthen their brands, expand their digital presence, improve customer engagement, and advance their digital operations.',
-} as const
+    "We combine strategic marketing, creative production, advertising, and software development to help organizations strengthen their brands, expand their digital presence, improve customer engagement, and advance their digital operations.",
+} as const;
 
 /** Proposal recipient — shown on the cover */
 export const client = {
-  name: 'DMC Real Estate',
-  shortName: 'DMC',
-  logoSrc: '/brand/dmc-logo.png',
-  presentedLabel: 'Presented to',
-} as const
+  name: "DMC Real Estate",
+  shortName: "DMC",
+  logoSrc: "/brand/dmc-logo.png",
+  presentedLabel: "Presented to",
+} as const;
 
 /** Public deck URL used for QR / phone viewing */
-export const shareBaseUrl = 'https://sheva-presentations.vercel.app'
+export const shareBaseUrl = "https://sheva-presentations.vercel.app";
 
 export function shareUrlForSlide(slideNumber: number): string {
-  return `${shareBaseUrl}/#/${slideNumber}`
+  return `${shareBaseUrl}/#/${slideNumber}`;
 }
 
 export const coverMeta = [
-  { label: 'Document', value: 'Proposal and pricing' },
-  { label: 'Developed by', value: 'Sheva Technologies' },
-  { label: 'Author', value: 'Yerosen Diriba' },
-  { label: 'Date', value: 'December 7, 2026' },
-] as const
+  { label: "Document", value: "Proposal and pricing" },
+  { label: "Developed by", value: "Sheva Technologies" },
+  { label: "Author", value: "Yerosen Diriba" },
+  { label: "Date", value: "December 7, 2026" },
+] as const;
 
-export const footerLine = `${company.name} · ${company.email} · ${company.phone} · ${company.website}`
+export const footerLine = `${company.name} · ${company.email} · ${company.phone} · ${company.website}`;
 
 export const aboutSheva = {
-  eyebrow: 'Who we are',
-  title: 'About Sheva',
-  lead: company.summary,
-  support: company.summaryExtra,
+  eyebrow: "Who we are",
+  title: "About Sheva",
+  lead: "Full-service digital marketing and creative solutions — strategy, production, advertising, and technology under one roof.",
   stats: [
-    { value: '6', label: 'Service pillars' },
-    { value: '4', label: 'Connected disciplines' },
-    { value: '1', label: 'Partner for growth' },
+    { value: "6", label: "Service pillars" },
+    { value: "5", label: "Connected disciplines" },
+    { value: "1", label: "Partner for growth" },
   ],
-  /** Profile §5 — four interconnected areas */
+  /** Interconnected service areas */
   pillars: [
     {
-      title: 'Strategy',
-      body: 'Understanding business objectives, audiences, market positioning, and digital opportunities.',
+      title: "Marketing Strategy",
+      body: "Objectives, audiences, and digital opportunities.",
     },
     {
-      title: 'Creative & production',
-      body: 'Transforming ideas and strategies into professional visual, audio, and digital content.',
+      title: "Creative & production",
+      body: "Visual, audio, and digital content — concept to delivery.",
     },
     {
-      title: 'Marketing & advertising',
-      body: 'Distributing content, reaching audiences, managing campaigns, and measuring performance.',
+      title: "Marketing & advertising",
+      body: "Campaigns, reach, and measurable performance.",
     },
     {
-      title: 'Technology',
-      body: 'Developing digital platforms, enterprise applications, and systems that support operations.',
+      title: "Event organizing",
+      body: "Brand experiences, launches, and on-ground activation.",
+    },
+    {
+      title: "Technology",
+      body: "Platforms and systems that run operations.",
     },
   ],
   commitment:
-    'We are committed to delivering professional services, maintaining transparent working relationships, embracing innovation, and developing solutions that respond to the evolving needs of businesses and institutions.',
+    "Professional delivery, transparent partnership, and solutions that grow with your business.",
   values: [
-    'Creativity',
-    'Strategy',
-    'Technology',
-    'Execution',
-    'Transparency',
-    'Innovation',
+    "Creativity",
+    "Strategy",
+    "Technology",
+    "Execution",
+    "Transparency",
+    "Innovation",
   ],
-} as const
+} as const;
 
-export const digitalMarketing = {
-  eyebrow: 'Services',
-  title: 'Digital Marketing',
-  lead: 'Strategic marketing, social, and paid campaigns that strengthen brand presence, educate customers, and drive acquisition.',
-  offerings: [
+/** Merged Digital Marketing + Media Production + Content Creation */
+export const services = {
+  eyebrow: "Services",
+  title: "Marketing, production & content",
+  lead: "Three capabilities. One partner.",
+  pillars: [
     {
-      title: 'Digital marketing strategy',
-      body: 'Business objectives, audience insight, market positioning, and campaign planning.',
-    },
-    {
-      title: 'Social media management',
-      body: 'Always-on presence across channels with content calendars, posting, and performance tracking.',
-    },
-    {
-      title: 'Paid advertising',
-      body: 'Digital campaigns, media buying, performance marketing, and brand-awareness programs.',
-    },
-    {
-      title: 'Brand & market presence',
-      body: 'A recognizable, consistent brand across digital and traditional media.',
-    },
-  ],
-  strip: 'Strategy → Creative & production → Marketing & advertising → Technology',
-} as const
-
-export const productionService = {
-  eyebrow: 'Services',
-  title: 'Media & Production',
-  lead: 'Corporate, commercial, and social production — from concept through studio delivery — under one roof.',
-  stages: [
-    {
-      label: '01',
-      title: 'Corporate & commercial',
+      title: "Digital Marketing",
       items: [
-        'Corporate profile videos',
-        'Commercial & promotional film',
-        'Interviews & executive features',
+        "Marketing strategy",
+        "Social media management",
+        "Paid ads & media buying",
+        "Brand presence",
       ],
     },
     {
-      label: '02',
-      title: 'Brand & product',
+      title: "Media & Production",
       items: [
-        'Product & brand photography',
-        'Corporate documentaries',
-        'Event & conference coverage',
+        "Corporate & commercial film",
+        "Product photography",
+        "Motion graphics",
+        "Podcast & studio",
       ],
     },
     {
-      label: '03',
-      title: 'Studio & post',
+      title: "Content & Branding",
       items: [
-        'Social media video production',
-        'Motion graphics & animation',
-        'Podcast & studio production',
+        "Brand identity",
+        "Marketing materials",
+        "Customer education",
+        "Corporate communication",
       ],
     },
   ],
-  strip: 'Transforming ideas and strategies into professional visual, audio, and digital content.',
-} as const
+  strip: "Strategy → Production → Marketing → Technology",
+} as const;
 
-export const contentCreation = {
-  eyebrow: 'Services',
-  title: 'Content & Branding',
-  lead: 'Brand identity, campaign creatives, and educational content that communicate products and services clearly.',
-  formats: [
+/** Partners featured on shevadigitals.com + additional collaborators */
+export const partners = {
+  eyebrow: "Trusted brands",
+  title: "Our partners",
+  lead: "Brands and organizations that grow with Sheva.",
+  items: [
+    { name: "Royal Foam", logoSrc: "/brand/partners/royal-foam.png" },
+    { name: "Royal Furniture", logoSrc: "/brand/partners/royal-furniture.png" },
+    { name: "Eyomer Hotel", logoSrc: "/brand/partners/eyomer-hotel.png" },
     {
-      title: 'Brand identity',
-      body: 'Brand identity development, corporate branding assets, and consistent visual systems.',
+      name: "Kingdom Real Estate",
+      logoSrc: "/brand/partners/kingdom-real-estate.png",
+    },
+    { name: "Meraki", logoSrc: "/brand/partners/meraki.png" },
+    { name: "Emyona Signage", logoSrc: "/brand/partners/emyona-signage.png" },
+    { name: "Yoyo Socks", logoSrc: "/brand/partners/yoyo-socks.png" },
+    { name: "Ghion Homes", logoSrc: "/brand/partners/ghion-homes.png" },
+    { name: "BGI Ethiopia", logoSrc: "/brand/partners/bgi-ethiopia.webp" },
+    {
+      name: "General Wingate",
+      logoSrc: "/brand/partners/general-wingate.png",
     },
     {
-      title: 'Marketing materials',
-      body: 'Campaign visual design and marketing collateral built for awareness and conversion.',
+      name: "Spark AH Trading",
+      logoSrc: "/brand/partners/spark-ah-trading.png",
     },
     {
-      title: 'Customer education',
-      body: 'Educational content that explains products, services, and digital platforms clearly.',
-    },
-    {
-      title: 'Corporate communication',
-      body: 'Institutional videos, company profiles, and stakeholder communication materials.',
+      name: "Africa Holding Group",
+      logoSrc: "/brand/partners/africa-holding-group.png",
     },
   ],
-  strip: 'Creativity, strategy, technology, and execution — working as one.',
-} as const
+} as const;
+
+/** RESOP section opener */
+export const platform = {
+  eyebrow: "RESOP",
+  title: "Real Estate Sales Operation Platform",
+  lead: "One platform for leads, stock, and commissions — built for the whole sales team.",
+  principles: [
+    {
+      title: "One lead, one owner",
+      body: "Every lead recorded once, followed by one accountable agent.",
+    },
+    {
+      title: "Stock never sold twice",
+      body: "A held or booked unit is instantly unavailable to everyone else.",
+    },
+    {
+      title: "Price and pay need approval",
+      body: "Every change logged — who asked, who approved, and why.",
+    },
+  ],
+} as const;
 
 /** RESOP — benefits (orig slide 4) */
 export const benefits = {
-  title: 'What you get with Sheva',
+  title: "What you get with Sheva",
   items: [
     {
-      title: 'Comprehensive reports',
-      body: 'Sales, stock, commission and source reports',
+      title: "Comprehensive reports",
+      body: "Sales, stock, commission and source reports",
     },
     {
-      title: 'Real-time data updates',
-      body: 'Dashboards kept within minutes of real time',
+      title: "Real-time data updates",
+      body: "Dashboards kept within minutes of real time",
     },
     {
-      title: 'Flexible payment',
-      body: 'One-time or subscription, paid in stages',
+      title: "Flexible payment",
+      body: "One-time or subscription, paid in stages",
     },
     {
-      title: 'Full data ownership',
-      body: 'Your records, exportable at any time',
+      title: "Full data ownership",
+      body: "Your records, exportable at any time",
     },
     {
-      title: 'Client portal',
-      body: 'Buyers see bookings, payments and documents',
+      title: "Client portal",
+      body: "Buyers see bookings, payments and documents",
     },
   ],
-  availableOn: ['Web', 'Android app', 'iOS app'],
+  availableOn: ["Web", "Android app", "iOS app"],
   footnote:
-    'Client portal is part of Enterprise and an add-on for Professional.',
-} as const
+    "Client portal is part of Enterprise and an add-on for Professional.",
+} as const;
 
 /** RESOP — modalities (orig slide 5) */
 export const modalities = {
-  title: 'Two ways to own and run it',
+  title: "Two ways to own and run it",
   items: [
     {
-      label: 'Modality 1',
-      title: 'One-time payment',
-      subtitle: 'Full handover, full management',
+      label: "Modality 1",
+      title: "One-time payment",
+      subtitle: "Full handover, full management",
       bullets: [
-        'You own the platform and run it in-house',
-        'Source code, deployment and training handed over',
-        'Pay once, with optional annual support',
-        'Best for developers with their own IT team',
+        "You own and run the platform in-house",
+        "Source code, deployment, and training included",
+        "Pay once — optional annual support",
+        "Best with your own IT team",
       ],
       dark: false,
     },
     {
-      label: 'Modality 2',
-      title: 'Subscription',
-      subtitle: 'Managed by Sheva',
+      label: "Modality 2",
+      title: "Subscription",
+      subtitle: "Managed by Sheva",
       bullets: [
-        'Sheva hosts, updates, monitors and supports',
-        'Low setup fee and a predictable monthly cost',
-        'Add users and projects as you grow',
-        'Best for teams that want to focus on selling',
+        "Sheva hosts, updates, and supports",
+        "Low setup fee, predictable monthly cost",
+        "Add users and projects as you grow",
+        "Best when you want to focus on selling",
       ],
       dark: true,
     },
   ],
-} as const
+} as const;
 
 /** RESOP — comparison matrix (orig slide 6) */
 export const packagesMatrix = {
-  title: 'Three packages, in both modalities',
-  columns: ['Essential', 'Professional', 'Enterprise'] as const,
+  title: "Three packages, in both modalities",
+  columns: ["Essential", "Professional", "Enterprise"] as const,
   highlightColumn: 1,
   rows: [
     {
-      feature: 'Leads, follow-up, pipeline, holds and booking',
-      values: ['✓', '✓', '✓'],
+      feature: "Leads, pipeline, holds & booking",
+      values: ["✓", "✓", "✓"],
     },
     {
-      feature: 'Supervisor dashboards and standard reports',
-      values: ['✓', '✓', '✓'],
+      feature: "Supervisor dashboards & reports",
+      values: ["✓", "✓", "✓"],
     },
     {
-      feature: 'Commissions, statements and claims',
-      values: ['✓', '✓', '✓'],
+      feature: "Commissions, statements & claims",
+      values: ["✓", "✓", "✓"],
     },
     {
-      feature: 'Price-change approval and quotations',
-      values: ['✓', '✓', '✓'],
+      feature: "Price approval & quotations",
+      values: ["✓", "✓", "✓"],
     },
     {
-      feature: 'Material library, WhatsApp and Telegram',
-      values: ['—', '✓', '✓'],
+      feature: "Materials, WhatsApp & Telegram",
+      values: ["—", "✓", "✓"],
     },
     {
-      feature: 'Management dashboards and report builder',
-      values: ['—', 'Dashboards', 'Dashboards + builder'],
+      feature: "Management dashboards & builder",
+      values: ["—", "Dashboards", "Dashboards + builder"],
     },
     {
-      feature: 'Customer documents and e-signature',
-      values: ['—', '—', '✓'],
+      feature: "Documents & e-signature",
+      values: ["—", "—", "✓"],
     },
     {
-      feature: 'Client portal',
-      values: ['—', 'Add-on', '✓'],
+      feature: "Client portal",
+      values: ["—", "Add-on", "✓"],
     },
     {
-      feature: 'Payment tracking and channel-partner access',
-      values: ['—', '—', '✓'],
+      feature: "Payments & partner access",
+      values: ["—", "—", "✓"],
     },
     {
-      feature: 'Targets and leaderboards',
-      values: ['—', '—', '✓'],
+      feature: "Targets & leaderboards",
+      values: ["—", "—", "✓"],
     },
   ],
-} as const
+} as const;
 
 /** RESOP — package includes (orig slide 7) */
 export const packageIncludes = {
-  title: 'What each package includes',
+  title: "What each package includes",
   packages: [
     {
-      name: 'Essential',
-      subtitle: 'Selling with control',
+      name: "Essential",
+      subtitle: "Selling with control",
       items: [
-        'Lead entry, source tracking',
-        'Assignment, duplicate control',
-        'Follow-ups and Today screen',
-        'Pipeline and site visits',
-        'Unit holds and booking',
-        'Dashboards, standard reports',
+        "Lead entry, source tracking",
+        "Assignment, duplicate control",
+        "Follow-ups and Today screen",
+        "Pipeline and site visits",
+        "Unit holds and booking",
+        "Dashboards, standard reports",
       ],
     },
     {
-      name: 'Professional',
-      subtitle: 'Everything in Essential, plus',
+      name: "Professional",
+      subtitle: "Everything in Essential, plus",
       items: [
-        'Commissions and claims',
-        'Price approval, quotations',
-        'Material library',
-        'WhatsApp and Telegram alerts',
-        'Management dashboards',
+        "Commissions and claims",
+        "Price approval, quotations",
+        "Material library",
+        "WhatsApp and Telegram alerts",
+        "Management dashboards",
       ],
     },
     {
-      name: 'Enterprise',
-      subtitle: 'Everything in Professional, plus',
+      name: "Enterprise",
+      subtitle: "Everything in Professional, plus",
       items: [
-        'Documents, e-signature',
-        'Client portal',
-        'Payment tracking',
-        'Partner and broker access',
-        'Targets and report builder',
+        "Documents, e-signature",
+        "Client portal",
+        "Payment tracking",
+        "Partner and broker access",
+        "Targets and report builder",
       ],
     },
   ],
-  strip:
-    'All packages: real-time data · comprehensive reports · full data ownership · web, Android, iOS',
-} as const
+  strip: "All packages: real-time data · full ownership · web, Android, iOS",
+} as const;
 
 /** RESOP — one-time pricing (orig slide 8) */
 export const oneTimePricing = {
-  title: 'One-time payment: full handover',
+  title: "One-time payment: full handover",
   packages: [
     {
-      name: 'Essential',
-      subtitle: 'Selling with control',
+      name: "Essential",
+      subtitle: "Selling with control",
       price: 378000,
-      priceLabel: 'one-time license',
+      priceLabel: "one-time license",
       featured: false,
       items: [
-        'Leads, pipeline, follow-up',
-        'Unit holds and booking',
-        'Supervisor dashboards',
-        'Standard reports',
+        "Leads, pipeline, follow-up",
+        "Unit holds and booking",
+        "Supervisor dashboards",
+        "Standard reports",
       ],
     },
     {
-      name: 'Professional',
-      subtitle: 'Money and governance',
+      name: "Professional",
+      subtitle: "Money and governance",
       price: 798000,
-      priceLabel: 'one-time license',
+      priceLabel: "one-time license",
       featured: true,
       items: [
-        'Everything in Essential',
-        'Commissions and claims',
-        'Price approval, quotations',
-        'WhatsApp and Telegram',
-        'Management dashboards',
+        "Everything in Essential",
+        "Commissions and claims",
+        "Price approval, quotations",
+        "WhatsApp and Telegram",
+        "Management dashboards",
       ],
     },
     {
-      name: 'Enterprise',
-      subtitle: 'Companywide',
+      name: "Enterprise",
+      subtitle: "Companywide",
       price: 1365000,
-      priceLabel: 'one-time license',
+      priceLabel: "one-time license",
       featured: false,
       items: [
-        'Everything in Professional',
-        'Client portal, e-signature',
-        'Payments, partner access',
-        'Targets and report builder',
+        "Everything in Professional",
+        "Client portal, e-signature",
+        "Payments, partner access",
+        "Targets and report builder",
       ],
     },
   ],
-  strip:
-    'Every package includes full source code handover, deployment, training and 12 months of warranty support.',
-  footnote:
-    'ETB, including applicable taxes. Indicative until discovery is complete.',
-} as const
+  strip: "Includes source code, deployment, training, and 12 months warranty.",
+  footnote: "ETB, incl. taxes. Indicative until discovery.",
+} as const;
 
 /** RESOP — subscription pricing (orig slide 9) */
 export const subscriptionPricing = {
-  title: 'Subscription: managed by Sheva',
+  title: "Subscription: managed by Sheva",
   setupFee: 20500,
   packages: [
     {
-      name: 'Essential',
-      subtitle: 'Selling with control',
+      name: "Essential",
+      subtitle: "Selling with control",
       price: 33750,
-      priceLabel: 'per month',
+      priceLabel: "per month",
       featured: false,
       items: [
-        'Essential feature set',
-        'Hosting, backups, updates',
-        'Sheva-managed support',
+        "Essential feature set",
+        "Hosting, backups, updates",
+        "Sheva-managed support",
       ],
     },
     {
-      name: 'Professional',
-      subtitle: 'Money and governance',
+      name: "Professional",
+      subtitle: "Money and governance",
       price: 45600,
-      priceLabel: 'per month',
+      priceLabel: "per month",
       featured: true,
       items: [
-        'Professional feature set',
-        'Hosting, backups, updates',
-        'Priority support',
+        "Professional feature set",
+        "Hosting, backups, updates",
+        "Priority support",
       ],
     },
     {
-      name: 'Enterprise',
-      subtitle: 'Companywide',
+      name: "Enterprise",
+      subtitle: "Companywide",
       price: 67200,
-      priceLabel: 'per month',
+      priceLabel: "per month",
       featured: false,
       items: [
-        'Enterprise feature set',
-        'Hosting, backups, updates',
-        'Account manager',
+        "Enterprise feature set",
+        "Hosting, backups, updates",
+        "Account manager",
       ],
     },
   ],
   strip:
-    'Hosting, monitoring, upgrades and support are all managed by Sheva. Annual billing saves 10%.',
-  footnote:
-    'ETB, excluding applicable taxes. Indicative until discovery is complete. Minimum term and notice period set in the agreement.',
-} as const
+    "Hosting, upgrades, and support managed by Sheva. Annual billing −10%.",
+  footnote: "ETB, excl. taxes. Indicative until discovery.",
+} as const;
 
 /**
  * RESOP — payment flow (orig slide 10)
  * TODO(content): slide 9 says annual billing saves 10%; this slide shows −20%.
  */
 export const paymentFlow = {
-  title: 'Flexible payment, full data ownership',
+  title: "Flexible payment, full data ownership",
   rows: [
     {
-      label: 'One-time payment',
+      label: "One-time payment",
       steps: [
-        { label: 'Signing', detail: 'Agreement Signing' },
-        { label: 'Go live', detail: 'Pilot testing and training' },
-        { label: 'Start', detail: 'Go live and start operation' },
+        { label: "Signing", detail: "Agreement Signing" },
+        { label: "Go live", detail: "Pilot testing and training" },
+        { label: "Start", detail: "Go live and start operation" },
       ],
-      caption: 'Optional support and updates',
+      caption: "Optional support and updates",
     },
     {
-      label: 'Subscription',
+      label: "Subscription",
       steps: [
-        { label: 'Setup', detail: 'Signing' },
-        { label: 'Monthly', detail: 'Or quarterly' },
-        { label: '−20%', detail: 'Annual billing' },
+        { label: "Setup", detail: "Signing" },
+        { label: "Monthly", detail: "Or quarterly" },
+        { label: "−20%", detail: "Annual billing" },
       ],
-      caption:
-        'Cancel with 90 days’ notice and take a full data export.',
+      caption: "Cancel with 90 days’ notice and take a full data export.",
     },
   ],
   ownership: {
-    title: 'Full data ownership',
-    body: 'Your leads, client records, documents, prices and commissions belong to you. They are kept separate from every other customer and can be exported at any time.',
+    title: "Full data ownership",
+    body: "Your leads, records, prices, and commissions stay yours — separate, exportable anytime.",
   },
-} as const
+} as const;
 
 /** RESOP — 3-year cost chart (orig slide 11) */
 export const costGlance = {
-  title: 'Three-year cost at a glance',
-  chartTitle: 'Total cost over 3 years (ETB thousands)',
-  categories: ['Essential', 'Professional', 'Enterprise'] as const,
+  title: "Three-year cost at a glance",
+  chartTitle: "Total cost over 3 years (ETB thousands)",
+  categories: ["Essential", "Professional", "Enterprise"] as const,
   series: [
     {
-      name: 'One-time (license + support from year 2)',
-      key: 'oneTime',
-      color: '#17304D',
+      name: "One-time (license + support from year 2)",
+      key: "oneTime",
+      color: "#17304D",
       values: [514, 1085, 1856],
     },
     {
-      name: 'Subscription (setup + 36 months)',
-      key: 'subscription',
-      color: '#D4A02C',
+      name: "Subscription (setup + 36 months)",
+      key: "subscription",
+      color: "#D4A02C",
       values: [620, 1315, 2587],
     },
   ],
   insights: [
     {
-      title: 'One-time costs less',
-      body: 'when you have the team to host and run the platform yourself.',
+      title: "One-time costs less",
+      body: "When you can host and run the platform yourself.",
       dark: false,
     },
     {
-      title: 'Subscription removes IT burden',
-      body: 'Hosting, upgrades, monitoring and support stay with Sheva.',
+      title: "Subscription removes IT burden",
+      body: "Hosting, upgrades, and support stay with Sheva.",
       dark: true,
     },
   ],
-  footnote:
-    'One-time totals exclude your own hosting and admin costs.',
-} as const
-
-/** RESOP — rollout (orig slide 12) */
-export const rollout = {
-  title: 'Rollout and what each package unlocks',
-  stages: [
-    {
-      timing: 'Weeks 1–4',
-      title: 'Discovery',
-      body: 'Map how you sell and agree the rules',
-      dark: true,
-    },
-    {
-      timing: 'Months 2–5',
-      title: '1 · Selling with control',
-      body: 'Leads, pipeline, holds and booking',
-      dark: false,
-    },
-    {
-      timing: 'Months 6–8',
-      title: '2 · Money and governance',
-      body: 'Commissions, claims and price approvals',
-      dark: false,
-    },
-    {
-      timing: 'Months 9–12',
-      title: '3 · Companywide',
-      body: 'All teams, portal and e-signature',
-      dark: false,
-    },
-    {
-      timing: 'From month 13',
-      title: '4 · Improvement',
-      body: 'Predictive scoring and forecasting',
-      dark: false,
-    },
-  ],
-  packageBars: [
-    { name: 'Essential', coverage: 'Stage 1' },
-    { name: 'Professional', coverage: 'Stages 1–2' },
-    { name: 'Enterprise', coverage: 'Stages 1–3, then improvement' },
-  ],
-  footnote:
-    'Each stage starts with a 2–4 week pilot on one project. Timings are indicative and confirmed after discovery.',
-} as const
+  footnote: "One-time totals exclude your own hosting costs.",
+} as const;
 
 /** RESOP — add-ons (orig slide 13) */
 export const addons = {
-  title: 'Other Projects',
-  columns: ['Add-on', 'One-time modality', 'Subscription modality'] as const,
+  title: "Other Projects",
+  columns: ["Add-on", "One-time", "Subscription"] as const,
   rows: [
-    ['Construction Management', 'Quoted', 'Quoted'],
-    ['Property Management', 'Quoted', 'Quoted'],
-    ['Additional project onboarding', 'Quoted', 'Quoted'],
-    ['Extra training on Digital Literacy', 'Quoted', 'Quoted'],
-    ['Annual support and updates', 'Quoted', 'Included'],
-    ['Custom integrations (accounting, ERP)', 'Quoted', 'Quoted'],
+    ["Construction Management", "Quoted", "Quoted"],
+    ["Property Management", "Quoted", "Quoted"],
+    ["Extra project onboarding", "Quoted", "Quoted"],
+    ["Digital literacy training", "Quoted", "Quoted"],
+    ["Annual support & updates", "Quoted", "Included"],
+    ["Custom integrations (ERP)", "Quoted", "Quoted"],
   ],
-  footnote:
-    'WhatsApp Business and SMS message fees are billed at cost. ETB, excluding applicable taxes.',
-} as const
+  footnote: "WhatsApp & SMS billed at cost. ETB, excl. taxes.",
+} as const;
 
 /** RESOP — next steps (orig slide 14) */
 export const nextSteps = {
-  title: 'Next steps',
+  title: "Next steps",
   steps: [
     {
       number: 1,
-      title: 'Discovery workshop',
-      body: 'We map your sales process, commission and approval rules.',
+      title: "Discovery workshop",
+      body: "Map your sales process, commissions, and approvals.",
     },
     {
       number: 2,
-      title: 'Choose modality and package',
-      body: 'One-time or subscription, Essential, Professional or Enterprise.',
+      title: "Choose modality & package",
+      body: "One-time or subscription · Essential, Professional, or Enterprise.",
     },
     {
       number: 3,
-      title: 'Sign and start the pilot',
-      body: 'Pilot on one project, then go or no-go before wider rollout.',
+      title: "Sign and start the pilot",
+      body: "Pilot on one project, then go or no-go.",
     },
   ],
-  contactLine: 'Digital Solutions & Technology | Addis Ababa, Ethiopia',
-  footnote: 'Pricing valid for 30 days from December 7, 2026.',
-} as const
+  contactLine: "Digital Solutions & Technology · Addis Ababa",
+  footnote: "Pricing valid 30 days from December 7, 2026.",
+} as const;
 
 export function formatEtb(amount: number): string {
-  return `ETB ${amount.toLocaleString('en-US')}`
+  return `ETB ${amount.toLocaleString("en-US")}`;
 }
 
 /**
@@ -614,123 +569,111 @@ export function formatEtb(amount: number): string {
  */
 export const slides: SlideMeta[] = [
   {
-    id: 'title',
+    id: "title",
     number: 1,
-    title: 'Real Estate Sales Operation Platform (RESOP)',
+    title: "Real Estate Sales Operation Platform (RESOP)",
     dark: true,
-    notes: 'Open with brand and proposal framing.',
+    notes: "Open with brand and proposal framing.",
   },
   {
-    id: 'about',
+    id: "about",
     number: 2,
-    title: 'About Sheva',
-    notes: 'Company introduction before services and RESOP.',
+    title: "About Sheva",
+    notes: "Company introduction before services and RESOP.",
   },
   {
-    id: 'digitalMarketing',
+    id: "services",
     number: 3,
-    title: 'Digital Marketing',
-    notes: '',
+    title: "Marketing, production & content",
+    notes: "",
   },
   {
-    id: 'production',
+    id: "partners",
     number: 4,
-    title: 'Media & Production',
-    notes: '',
+    title: "Our partners",
+    notes: "",
   },
   {
-    id: 'contentCreation',
+    id: "platform",
     number: 5,
-    title: 'Content Creation',
-    notes: '',
+    title: "Real Estate Sales Operation Platform",
+    notes: "",
   },
   {
-    id: 'platform',
+    id: "coverage",
     number: 6,
-    title: 'One platform for the whole sales team',
-    notes: '',
+    title: "What the platform covers",
+    notes: "",
   },
   {
-    id: 'coverage',
+    id: "benefits",
     number: 7,
-    title: 'What the platform covers',
-    notes: '',
+    title: "What you get with Sheva",
+    notes: "",
   },
   {
-    id: 'benefits',
+    id: "modalities",
     number: 8,
-    title: 'What you get with Sheva',
-    notes: '',
+    title: "Two ways to own and run it",
+    notes: "",
   },
   {
-    id: 'modalities',
+    id: "packages",
     number: 9,
-    title: 'Two ways to own and run it',
-    notes: '',
+    title: "Three packages, in both modalities",
+    notes: "",
   },
   {
-    id: 'packages',
+    id: "includes",
     number: 10,
-    title: 'Three packages, in both modalities',
-    notes: '',
+    title: "What each package includes",
+    notes: "",
   },
   {
-    id: 'includes',
+    id: "oneTime",
     number: 11,
-    title: 'What each package includes',
-    notes: '',
+    title: "One-time payment: full handover",
+    notes: "",
   },
   {
-    id: 'oneTime',
+    id: "subscription",
     number: 12,
-    title: 'One-time payment: full handover',
-    notes: '',
+    title: "Subscription: managed by Sheva",
+    notes: "",
   },
   {
-    id: 'subscription',
+    id: "payment",
     number: 13,
-    title: 'Subscription: managed by Sheva',
-    notes: '',
+    title: "Flexible payment, full data ownership",
+    notes: "",
   },
   {
-    id: 'payment',
+    id: "cost",
     number: 14,
-    title: 'Flexible payment, full data ownership',
-    notes: '',
+    title: "Three-year cost at a glance",
+    notes: "",
   },
   {
-    id: 'cost',
+    id: "addons",
     number: 15,
-    title: 'Three-year cost at a glance',
-    notes: '',
+    title: "Other Projects",
+    notes: "",
   },
   {
-    id: 'rollout',
+    id: "nextSteps",
     number: 16,
-    title: 'Rollout and what each package unlocks',
-    notes: '',
-  },
-  {
-    id: 'addons',
-    number: 17,
-    title: 'Other Projects',
-    notes: '',
-  },
-  {
-    id: 'nextSteps',
-    number: 18,
-    title: 'Next steps',
+    title: "Next steps",
     dark: true,
-    notes: '',
+    notes: "",
   },
-]
+];
 
-export const TOTAL_SLIDES = slides.length
+export const TOTAL_SLIDES = slides.length;
 
 export function getSlide(index: number): SlideMeta {
-  return slides[Math.max(0, Math.min(index, slides.length - 1))]!
+  return slides[Math.max(0, Math.min(index, slides.length - 1))]!;
 }
 
 export function formatSlideNumber(n: number, total = TOTAL_SLIDES): string {
-  return `${String(n).padStart(2, '0')} / ${String(total).padStart(2, '0')}`
+  return `${String(n).padStart(2, "0")} / ${String(total).padStart(2, "0")}`;
 }

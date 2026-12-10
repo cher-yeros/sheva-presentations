@@ -47,7 +47,7 @@ const coverage = [
 
 export function CoverageSlide() {
   return (
-    <SlideFrame slideNumber={7} title="What the platform covers">
+    <SlideFrame slideNumber={6} title="What the platform covers">
       <motion.div
         className="flex h-full flex-col"
         initial="hidden"
@@ -69,7 +69,7 @@ export function CoverageSlide() {
             >
               <IconCircle icon={item.icon} size="sm" />
               <h3 className="text-card-title font-bold text-navy">{item.title}</h3>
-              <p className="text-lg text-slate">{item.body}</p>
+              <p className="text-body text-slate">{item.body}</p>
             </div>
           ))}
         </motion.div>

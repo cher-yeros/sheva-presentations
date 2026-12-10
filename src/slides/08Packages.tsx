@@ -16,7 +16,7 @@ function CellValue({ value }: { value: string }) {
 
 export function PackagesSlide() {
   return (
-    <SlideFrame slideNumber={10} title={packagesMatrix.title}>
+    <SlideFrame slideNumber={9} title={packagesMatrix.title}>
       <motion.div
         className="flex h-full flex-col"
         initial="hidden"
@@ -34,11 +34,11 @@ export function PackagesSlide() {
           <table className="w-full border-collapse text-left">
             <thead>
               <tr className="bg-navy text-white">
-                <th className="px-6 py-5 text-base font-semibold">Feature</th>
+                <th className="px-6 py-5 text-body font-semibold">Feature</th>
                 {packagesMatrix.columns.map((col, i) => (
                   <th
                     key={col}
-                    className={`px-5 py-5 text-center text-base font-semibold ${
+                    className={`px-5 py-5 text-center text-body font-semibold ${
                       i === packagesMatrix.highlightColumn ? 'bg-navy-deep' : ''
                     }`}
                   >
@@ -54,11 +54,11 @@ export function PackagesSlide() {
                   variants={rise}
                   className={ri % 2 === 0 ? 'bg-white' : 'bg-panel'}
                 >
-                  <td className="px-6 py-4 text-[17px] text-navy">{row.feature}</td>
+                  <td className="px-6 py-4 text-body text-navy">{row.feature}</td>
                   {row.values.map((value, ci) => (
                     <td
                       key={`${row.feature}-${ci}`}
-                      className={`px-5 py-4 text-center text-[17px] ${
+                      className={`px-5 py-4 text-center text-body ${
                         ci === packagesMatrix.highlightColumn ? 'bg-gold-soft/40' : ''
                       }`}
                     >

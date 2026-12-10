@@ -15,7 +15,7 @@ export function SlideHeader({
   return (
     <header className="shrink-0">
       {eyebrow && (
-        <p className="text-sm font-semibold uppercase tracking-[0.22em] text-gold">
+        <p className="text-eyebrow font-semibold uppercase tracking-eyebrow text-gold">
           {eyebrow}
         </p>
       )}
@@ -26,10 +26,10 @@ export function SlideHeader({
       >
         {title}
       </h2>
-      <div className="mt-4 h-[3px] w-14 bg-gold" aria-hidden />
+      <div className="mt-3 h-[3px] w-14 bg-gold" aria-hidden />
       {subtitle && (
         <p
-          className={`mt-5 max-w-[1200px] text-body leading-snug ${
+          className={`mt-4 max-w-[1100px] text-body font-medium leading-snug ${
             dark ? 'text-white/75' : 'text-slate'
           }`}
         >

@@ -72,12 +72,12 @@ export function SlideFrame({
                   <span className="block font-medium opacity-90">
                     {company.name}
                   </span>
-                  <span className="mt-0.5 block text-xs">
+                  <span className="mt-0.5 block text-base">
                     {company.email} · {company.phone}
                   </span>
                 </p>
               ) : (
-                <p className="truncate text-[13px]">
+                <p className="truncate text-[18px]">
                   {company.name} · {company.email} · {company.phone} ·{" "}
                   {company.website}
                 </p>
@@ -87,20 +87,20 @@ export function SlideFrame({
               <>
                 <span className="h-5 w-px shrink-0 bg-border" aria-hidden />
                 <div className="flex items-center gap-2.5 opacity-90">
-                  <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">
+                  <span className="text-[16px] font-semibold uppercase tracking-[0.14em] text-muted">
                     For
                   </span>
-                  <ClientLogo height={28} maxWidth={110} />
+                  <ClientLogo height={32} maxWidth={120} />
                 </div>
               </>
             )}
             {!fluid && dark && (
-              <p className="shrink-0 text-[13px] text-white/35">
+              <p className="shrink-0 text-[18px] text-white/35">
                 For {client.name}
               </p>
             )}
           </div>
-          <p className="shrink-0 text-sm font-semibold tabular-nums tracking-wide">
+          <p className="shrink-0 text-lg font-semibold tabular-nums tracking-wide">
             {formatSlideNumber(slideNumber, TOTAL_SLIDES)}
           </p>
         </footer>

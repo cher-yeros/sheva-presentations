@@ -8,7 +8,7 @@ import { rise } from '../motion'
 
 export function NextStepsSlide() {
   return (
-    <SlideFrame slideNumber={18} title={nextSteps.title} dark showFooter={false}>
+    <SlideFrame slideNumber={16} title={nextSteps.title} dark showFooter={false}>
       <motion.div
         className="flex h-full flex-col"
         initial="hidden"
@@ -27,8 +27,8 @@ export function NextStepsSlide() {
                   {step.number}
                 </div>
                 <div>
-                  <h3 className="text-[28px] font-bold text-white">{step.title}</h3>
-                  <p className="mt-2 text-lg leading-relaxed text-white/70">{step.body}</p>
+                  <h3 className="text-card-title font-bold text-white">{step.title}</h3>
+                  <p className="mt-2 text-body leading-snug text-white/70">{step.body}</p>
                 </div>
               </div>
             ))}
@@ -37,10 +37,10 @@ export function NextStepsSlide() {
           <div className="flex flex-col rounded-card bg-white p-9 text-navy shadow-elevated">
             <ShevaLogo variant="blue" size={48} />
             <p className="mt-6 text-2xl font-bold italic text-navy">{company.tagline}</p>
-            <p className="mt-3 text-[28px] font-bold">{company.name.replace('SHEVA', 'Sheva')}</p>
-            <p className="mt-2 text-base text-slate">{nextSteps.contactLine}</p>
+            <p className="mt-3 text-card-title font-bold">{company.name.replace('SHEVA', 'Sheva')}</p>
+            <p className="mt-2 text-caption text-slate">{nextSteps.contactLine}</p>
 
-            <div className="mt-8 space-y-4 text-lg">
+            <div className="mt-8 space-y-4 text-body">
               <a
                 href={`mailto:${company.email}`}
                 className="flex items-center gap-3 text-navy hover:text-sheva"
@@ -66,7 +66,7 @@ export function NextStepsSlide() {
               </a>
             </div>
 
-            <p className="mt-auto pt-8 text-sm text-slate">{nextSteps.footnote}</p>
+            <p className="mt-auto pt-8 text-caption text-slate">{nextSteps.footnote}</p>
           </div>
         </motion.div>
       </motion.div>

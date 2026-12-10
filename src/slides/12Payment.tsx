@@ -8,7 +8,7 @@ import { rise } from '../motion'
 
 export function PaymentSlide() {
   return (
-    <SlideFrame slideNumber={14} title={paymentFlow.title}>
+    <SlideFrame slideNumber={13} title={paymentFlow.title}>
       <motion.div
         className="flex h-full flex-col"
         initial="hidden"
@@ -21,8 +21,8 @@ export function PaymentSlide() {
 
         <motion.div variants={rise} className="mt-10 space-y-8">
           {paymentFlow.rows.map((row) => (
-            <div key={row.label} className="grid grid-cols-[200px_1fr] items-start gap-6">
-              <p className="pt-4 text-lg font-bold text-navy">{row.label}</p>
+            <div key={row.label} className="grid grid-cols-[260px_1fr] items-start gap-6">
+              <p className="pt-4 text-body font-bold text-navy">{row.label}</p>
               <div>
                 <div className="grid grid-cols-3 gap-4">
                   {row.steps.map((step, i) => (
@@ -36,14 +36,14 @@ export function PaymentSlide() {
                           aria-hidden
                         />
                       )}
-                      <p className="text-sm font-semibold uppercase tracking-[0.16em] text-gold">
+                      <p className="text-eyebrow font-semibold uppercase tracking-eyebrow text-gold">
                         {step.label}
                       </p>
-                      <p className="mt-2 text-xl font-bold text-navy">{step.detail}</p>
+                      <p className="mt-2 text-card-title font-bold text-navy">{step.detail}</p>
                     </div>
                   ))}
                 </div>
-                <p className="mt-3 text-base text-slate">{row.caption}</p>
+                <p className="mt-3 text-caption text-slate">{row.caption}</p>
               </div>
             </div>
           ))}
@@ -55,8 +55,8 @@ export function PaymentSlide() {
         >
           <IconCircle icon={FaDatabase} size="sm" />
           <div>
-            <h3 className="text-[26px] font-bold text-navy">{paymentFlow.ownership.title}</h3>
-            <p className="mt-2 text-lg leading-relaxed text-slate">
+            <h3 className="text-card-title font-bold text-navy">{paymentFlow.ownership.title}</h3>
+            <p className="mt-2 text-body leading-snug text-slate">
               {paymentFlow.ownership.body}
             </p>
           </div>

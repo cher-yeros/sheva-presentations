@@ -31,10 +31,10 @@ export function TitleSlide() {
           <div className="flex items-center gap-5">
             <ShevaLogo variant="white" size={64} />
             <div>
-              <p className="text-[15px] font-semibold uppercase tracking-[0.22em] text-white">
+              <p className="text-[22px] font-semibold uppercase tracking-[0.22em] text-white">
                 {company.name}
               </p>
-              <p className="mt-1.5 text-base italic text-white/50">
+              <p className="mt-1.5 text-[22px] italic text-white/50">
                 {company.tagline}
               </p>
             </div>
@@ -42,10 +42,10 @@ export function TitleSlide() {
 
           <div className="flex shrink-0 items-center gap-6 rounded-card bg-white py-4 pl-6 pr-8 shadow-elevated">
             <div className="flex flex-col justify-center border-r border-border pr-6">
-              <p className="whitespace-nowrap text-[11px] font-semibold uppercase tracking-[0.2em] text-muted">
+              <p className="whitespace-nowrap text-[16px] font-semibold uppercase tracking-[0.2em] text-muted">
                 {client.presentedLabel}
               </p>
-              <p className="mt-1 whitespace-nowrap text-sm font-semibold text-navy">
+              <p className="mt-1 whitespace-nowrap text-[20px] font-semibold text-navy">
                 {client.name}
               </p>
             </div>
@@ -57,7 +57,7 @@ export function TitleSlide() {
         <div className="mt-auto mb-auto max-w-[1280px] pt-8">
           <motion.p
             variants={rise}
-            className="text-[15px] font-semibold uppercase tracking-[0.28em] text-gold"
+            className="text-[22px] font-semibold uppercase tracking-[0.28em] text-gold"
           >
             Commercial proposal · Packages and pricing
           </motion.p>
@@ -72,20 +72,20 @@ export function TitleSlide() {
 
           <motion.p
             variants={rise}
-            className="mt-7 max-w-[980px] text-[26px] leading-snug text-white/72"
+            className="mt-7 max-w-[980px] text-[32px] font-medium leading-snug text-white/72"
           >
-            One platform to follow up leads, control stock and pay commissions,
-            for sales teams of 50 to 1,000+ agents.
+            Leads, stock, and commissions — one platform for teams of 50 to
+            1,000+ agents.
           </motion.p>
 
           <motion.div
             variants={rise}
             className="mt-10 border-l-[3px] border-gold pl-7"
           >
-            <p className="text-[12px] font-semibold uppercase tracking-[0.22em] text-gold">
+            <p className="text-eyebrow font-semibold uppercase tracking-eyebrow text-gold">
               {client.presentedLabel}
             </p>
-            <p className="mt-1 text-[30px] font-bold tracking-tight text-white">
+            <p className="mt-1 text-card-title font-bold tracking-tight text-white">
               {client.name}
             </p>
           </motion.div>
@@ -101,10 +101,10 @@ export function TitleSlide() {
               key={item.label}
               className={`px-8 py-7 ${i > 0 ? "border-l border-border" : ""}`}
             >
-              <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-gold">
+              <p className="text-[22px] font-semibold uppercase tracking-[0.18em] text-gold">
                 {item.label}
               </p>
-              <p className="mt-2 text-lg font-bold leading-snug">
+              <p className="mt-2 text-body font-bold leading-snug">
                 {item.value}
               </p>
             </div>

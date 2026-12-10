@@ -20,7 +20,7 @@ const platformIcons = [FaGlobe, FaAndroid, FaApple] as const
 
 export function BenefitsSlide() {
   return (
-    <SlideFrame slideNumber={8} title={benefits.title}>
+    <SlideFrame slideNumber={7} title={benefits.title}>
       <motion.div
         className="flex h-full flex-col"
         initial="hidden"
@@ -43,23 +43,23 @@ export function BenefitsSlide() {
                 className="flex flex-col gap-4 rounded-card border border-border bg-panel p-7"
               >
                 <IconCircle icon={Icon} size="sm" />
-                <h3 className="text-[26px] font-bold leading-tight text-navy">
+                <h3 className="text-card-title font-bold leading-tight text-navy">
                   {item.title}
                 </h3>
-                <p className="text-lg text-slate">{item.body}</p>
+                <p className="text-body text-slate">{item.body}</p>
               </div>
             )
           })}
 
           <div className="flex flex-col gap-4 rounded-card border border-border bg-navy p-7 text-white">
-            <p className="text-sm font-semibold uppercase tracking-[0.18em] text-gold">
+            <p className="text-eyebrow font-semibold uppercase tracking-eyebrow text-gold">
               Available on
             </p>
             <div className="mt-2 flex flex-col gap-4">
               {benefits.availableOn.map((label, i) => {
                 const Icon = platformIcons[i]!
                 return (
-                  <div key={label} className="flex items-center gap-3 text-lg">
+                  <div key={label} className="flex items-center gap-3 text-body">
                     <Icon className="text-gold" />
                     <span>{label}</span>
                   </div>
@@ -69,7 +69,7 @@ export function BenefitsSlide() {
           </div>
         </motion.div>
 
-        <motion.p variants={rise} className="mt-6 text-base text-slate">
+        <motion.p variants={rise} className="mt-6 text-caption text-slate">
           {benefits.footnote}
         </motion.p>
       </motion.div>

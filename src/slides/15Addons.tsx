@@ -6,7 +6,7 @@ import { rise } from '../motion'
 
 export function AddonsSlide() {
   return (
-    <SlideFrame slideNumber={17} title={addons.title}>
+    <SlideFrame slideNumber={15} title={addons.title}>
       <motion.div
         className="flex h-full flex-col"
         initial="hidden"
@@ -25,7 +25,7 @@ export function AddonsSlide() {
             <thead>
               <tr className="bg-navy text-white">
                 {addons.columns.map((col) => (
-                  <th key={col} className="px-8 py-5 text-base font-semibold">
+                  <th key={col} className="px-8 py-5 text-body font-semibold">
                     {col}
                   </th>
                 ))}
@@ -41,7 +41,7 @@ export function AddonsSlide() {
                   {row.map((cell, ci) => (
                     <td
                       key={`${row[0]}-${ci}`}
-                      className={`px-8 py-5 text-lg ${
+                      className={`px-8 py-5 text-body ${
                         ci === 0 ? 'font-semibold text-navy' : 'text-slate'
                       }`}
                     >
@@ -54,7 +54,7 @@ export function AddonsSlide() {
           </table>
         </motion.div>
 
-        <motion.p variants={rise} className="mt-auto pt-6 text-base text-slate">
+        <motion.p variants={rise} className="mt-auto pt-6 text-caption text-slate">
           {addons.footnote}
         </motion.p>
       </motion.div>
