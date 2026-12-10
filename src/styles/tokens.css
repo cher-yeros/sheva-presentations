@@ -1,0 +1,29 @@
+:root {
+  --navy: #17304d;
+  --gold: #d4a02c;
+  --slate: #5b7083;
+  --panel: #eef2f7;
+  --border: #dde3ea;
+  --muted: #8fa3b8;
+  --green: #1f8a70;
+  --white: #ffffff;
+
+  --stage-w: 1920px;
+  --stage-h: 1080px;
+
+  --pad-x: 96px;
+  --pad-y: 72px;
+
+  --radius-card: 14px;
+  --shadow-card: 0 2px 8px rgba(23, 48, 77, 0.06);
+
+  --font: 'Space Grotesk', system-ui, sans-serif;
+
+  --fs-eyebrow: 16px;
+  --fs-body: 24px;
+  --fs-card-title: 32px;
+  --fs-slide-title: 56px;
+  --fs-hero: 88px;
+
+  --transition-slide: 350ms;
+}
