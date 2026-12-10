@@ -22,7 +22,7 @@ export function IconCircle({
 }: IconCircleProps) {
   return (
     <div
-      className={`inline-flex shrink-0 items-center justify-center rounded-full bg-gold text-navy ${sizes[size]} ${className}`}
+      className={`inline-flex shrink-0 items-center justify-center rounded-full bg-gold-soft text-navy ${sizes[size]} ${className}`}
       aria-hidden={Icon || children ? true : undefined}
     >
       {Icon ? <Icon /> : children}

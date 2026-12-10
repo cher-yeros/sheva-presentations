@@ -1,5 +1,9 @@
 import type { ReactNode } from 'react'
-import { company, formatSlideNumber, TOTAL_SLIDES } from '../data/proposal'
+import { client, company, formatSlideNumber, TOTAL_SLIDES } from '../data/proposal'
+import { useIsFluidLayout } from '../context/LayoutContext'
+import { ClientLogo } from './brand/ClientLogo'
+import { SlideBackdrop } from './brand/SlideBackdrop'
+import { ShevaLogo } from './brand/ShevaLogo'
 
 interface SlideFrameProps {
   children: ReactNode
@@ -18,27 +22,76 @@ export function SlideFrame({
   showFooter = slideNumber > 1,
   className = '',
 }: SlideFrameProps) {
+  const fluid = useIsFluidLayout()
+
   return (
     <section
-      className={`relative flex h-full w-full flex-col overflow-hidden ${
-        dark ? 'bg-navy text-white' : 'bg-white text-navy'
-      } ${className}`}
+      className={`relative flex w-full flex-col ${
+        fluid ? 'min-h-full overflow-visible' : 'h-full overflow-hidden'
+      } ${dark ? 'bg-[#12263F] text-white' : 'bg-white text-navy'} ${className}`}
       aria-label={title ? `Slide ${slideNumber}: ${title}` : `Slide ${slideNumber}`}
     >
-      <div className="relative z-10 flex min-h-0 flex-1 flex-col px-24 pb-16 pt-16">
+      <SlideBackdrop variant={dark ? 'navy' : 'light'} />
+
+      <div
+        className={`relative z-10 flex min-h-0 flex-1 flex-col ${
+          fluid ? 'px-5 pb-28 pt-8 sm:px-8 sm:pt-10' : 'px-24 pb-20 pt-14'
+        }`}
+      >
         {children}
       </div>
 
       {showFooter && (
         <footer
-          className={`absolute inset-x-0 bottom-0 z-20 flex items-center justify-between px-24 pb-7 text-sm ${
-            dark ? 'text-white/50' : 'text-muted'
+          className={`z-20 flex items-center justify-between gap-4 border-t ${
+            fluid
+              ? 'relative mt-8 px-5 pb-24 pt-4 sm:px-8'
+              : 'absolute inset-x-0 bottom-0 px-24 pb-5 pt-3'
+          } ${
+            dark
+              ? 'border-white/10 text-white/45'
+              : 'border-border/80 text-muted'
           }`}
         >
-          <p className="truncate">
-            {company.name} · {company.email} · {company.phone} · {company.website}
-          </p>
-          <p className="shrink-0 tabular-nums font-medium">
+          <div className="flex min-w-0 items-center gap-4">
+            <ShevaLogo
+              variant={dark ? 'white' : 'blue'}
+              size={fluid ? 22 : 26}
+              className="opacity-85"
+            />
+            <div className="min-w-0">
+              {fluid ? (
+                <p className="leading-relaxed">
+                  <span className="block font-medium opacity-90">{company.name}</span>
+                  <span className="mt-0.5 block text-xs">
+                    {company.email} · {company.phone}
+                  </span>
+                </p>
+              ) : (
+                <p className="truncate text-[13px]">
+                  {company.name} · {company.email} · {company.phone} ·{' '}
+                  {company.website}
+                </p>
+              )}
+            </div>
+            {!fluid && !dark && (
+              <>
+                <span className="h-5 w-px shrink-0 bg-border" aria-hidden />
+                <div className="flex items-center gap-2 opacity-80">
+                  <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">
+                    For
+                  </span>
+                  <ClientLogo height={22} />
+                </div>
+              </>
+            )}
+            {!fluid && dark && (
+              <p className="shrink-0 text-[13px] text-white/35">
+                For {client.name}
+              </p>
+            )}
+          </div>
+          <p className="shrink-0 text-sm font-semibold tabular-nums tracking-wide">
             {formatSlideNumber(slideNumber, TOTAL_SLIDES)}
           </p>
         </footer>

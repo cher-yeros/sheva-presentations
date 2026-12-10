@@ -1,4 +1,4 @@
-@import "./styles/tokens.css";
+@import './styles/tokens.css';
 
 @tailwind base;
 @tailwind components;
@@ -14,12 +14,13 @@
 
   body {
     font-family: var(--font);
-    background: #0b1624;
+    background: #0f2136;
     color: var(--navy);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     overflow: hidden;
     user-select: none;
+    -webkit-tap-highlight-color: transparent;
   }
 
   button {
@@ -30,6 +31,48 @@
     outline: 2px solid var(--gold);
     outline-offset: 2px;
   }
+}
+
+/* Fluid / mobile typography — readable on small screens without the 1920 stage */
+html[data-deck-layout='fluid'] {
+  --fs-eyebrow: 0.7rem;
+  --fs-body: 1.05rem;
+  --fs-card-title: 1.25rem;
+  --fs-slide-title: clamp(1.75rem, 7vw, 2.35rem);
+  --fs-hero: clamp(2rem, 9vw, 3rem);
+}
+
+html[data-deck-layout='fluid'] .text-eyebrow {
+  font-size: var(--fs-eyebrow) !important;
+  letter-spacing: 0.14em;
+}
+
+html[data-deck-layout='fluid'] .text-body {
+  font-size: var(--fs-body) !important;
+  line-height: 1.5 !important;
+}
+
+html[data-deck-layout='fluid'] .text-card-title {
+  font-size: var(--fs-card-title) !important;
+}
+
+html[data-deck-layout='fluid'] .text-slide-title {
+  font-size: var(--fs-slide-title) !important;
+  line-height: 1.15 !important;
+}
+
+html[data-deck-layout='fluid'] .text-hero {
+  font-size: var(--fs-hero) !important;
+  line-height: 1.1 !important;
+}
+
+html[data-deck-layout='fluid'] .text-5xl {
+  font-size: 1.75rem !important;
+  line-height: 1.15 !important;
+}
+
+html[data-deck-layout='fluid'] .text-\[28px\] {
+  font-size: 1.2rem !important;
 }
 
 @media (prefers-reduced-motion: reduce) {
